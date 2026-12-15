@@ -33,7 +33,7 @@ Conventional deep segmentation networks treat infrared thermograms as static sta
 ![StyleGAN2-ADA Architecture](image/sgan.png)
 
 ### 2. Qualitative PINN Background Reconstruction & Residual Extraction
-![PINN Residual Extraction](image/pinn_results.jpg)
+![PINN Residual Extraction](image/pinn_result.jpg)
 
 ---
 
