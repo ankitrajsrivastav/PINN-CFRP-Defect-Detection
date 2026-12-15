@@ -30,7 +30,7 @@ Conventional deep segmentation networks treat infrared thermograms as static sta
 ## System Architecture
 
 ### 1. Project Pipeline
-![Project ](image/pipeline_diagram(1).png)
+![Project ](image/pipeline_pinn.png)
 
 ### 2. StyleGAN2-ADA Data Augmentation Pipeline
 ![StyleGAN2-ADA Architecture](image/sgan.png)
